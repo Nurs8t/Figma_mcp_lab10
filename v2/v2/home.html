@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Shop - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="screen">
+    <section class="content">
+      <header style="display:flex; flex-direction:column; gap:4px; width:100%;">
+        <p style="margin:0; color:var(--color-text-secondary); font-size:15px; line-height:22px;">Good morning, Aruzhan</p>
+        <h1 class="heading-h1">What would you like<br>today?</h1>
+      </header>
+
+      <label class="Input">
+        <svg class="icon" viewBox="0 0 18 18" aria-hidden="true">
+          <circle cx="8.25" cy="8.25" r="5.25"></circle>
+          <path d="M15 15L12.375 12.375"></path>
+        </svg>
+        <input type="search" placeholder="Search coffee" aria-label="Search coffee">
+      </label>
+
+      <div style="display:flex; flex-wrap:wrap; gap:8px; width:100%;">
+        <button class="Chip selected" type="button">All</button>
+        <button class="Chip" type="button">Espresso</button>
+        <button class="Chip" type="button">Latte</button>
+        <button class="Chip" type="button">Cold brew</button>
+      </div>
+
+      <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+        <h2 class="heading-h2">Popular</h2>
+        <a href="home.html" style="color:var(--color-brand-primary); font-size:16px; font-weight:500; line-height:22px; text-decoration:none;">See all</a>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:12px; width:100%;">
+        <div style="display:flex; gap:12px; width:100%;">
+          <div class="ProductCard">
+            <div class="product-image">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M34 22H37C38.3261 22 39.5979 22.5268 40.5355 23.4645C41.4732 24.4021 42 25.6739 42 27C42 28.3261 41.4732 29.5979 40.5355 30.5355C39.5979 31.4732 38.3261 32 37 32H34M16 6V12M24 6V12M8 18H34V28C34 30.6522 32.9464 33.1957 31.0711 35.0711C29.1957 36.9464 26.6522 38 24 38H18C15.3478 38 12.8043 36.9464 10.9289 35.0711C9.05357 33.1957 8 30.6522 8 28V18Z"></path>
+              </svg>
+            </div>
+            <div class="name">Cappuccino</div>
+            <div class="description">With oat milk</div>
+            <div class="price-row"><div class="price">1 450 ₸</div><button class="IconButton" type="button" aria-label="Add Cappuccino to cart"><svg class="icon" viewBox="0 0 18 18"><path d="M9 3.75V14.25M3.75 9H14.25"></path></svg></button></div>
+          </div>
+          <div class="ProductCard">
+            <div class="product-image">
+              <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M34 22H37C38.3261 22 39.5979 22.5268 40.5355 23.4645C41.4732 24.4021 42 25.6739 42 27C42 28.3261 41.4732 29.5979 40.5355 30.5355C39.5979 31.4732 38.3261 32 37 32H34M16 6V12M24 6V12M8 18H34V28C34 30.6522 32.9464 33.1957 31.0711 35.0711C29.1957 36.9464 26.6522 38 24 38H18C15.3478 38 12.8043 36.9464 10.9289 35.0711C9.05357 33.1957 8 30.6522 8 28V18Z"></path></svg>
+            </div>
+            <div class="name">Latte</div>
+            <div class="description">Classic, smooth</div>
+            <div class="price-row"><div class="price">1 600 ₸</div><button class="IconButton" type="button" aria-label="Add Latte to cart"><svg class="icon" viewBox="0 0 18 18"><path d="M9 3.75V14.25M3.75 9H14.25"></path></svg></button></div>
+          </div>
+        </div>
+        <div style="display:flex; gap:12px; width:100%;">
+          <div class="ProductCard">
+            <div class="product-image"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M34 22H37C38.3261 22 39.5979 22.5268 40.5355 23.4645C41.4732 24.4021 42 25.6739 42 27C42 28.3261 41.4732 29.5979 40.5355 30.5355C39.5979 31.4732 38.3261 32 37 32H34M16 6V12M24 6V12M8 18H34V28C34 30.6522 32.9464 33.1957 31.0711 35.0711C29.1957 36.9464 26.6522 38 24 38H18C15.3478 38 12.8043 36.9464 10.9289 35.0711C9.05357 33.1957 8 30.6522 8 28V18Z"></path></svg></div>
+            <div class="name">Espresso</div><div class="description">Double shot</div>
+            <div class="price-row"><div class="price">1 100 ₸</div><button class="IconButton" type="button" aria-label="Add Espresso to cart"><svg class="icon" viewBox="0 0 18 18"><path d="M9 3.75V14.25M3.75 9H14.25"></path></svg></button></div>
+          </div>
+          <div class="ProductCard">
+            <div class="product-image"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M34 22H37C38.3261 22 39.5979 22.5268 40.5355 23.4645C41.4732 24.4021 42 25.6739 42 27C42 28.3261 41.4732 29.5979 40.5355 30.5355C39.5979 31.4732 38.3261 32 37 32H34M16 6V12M24 6V12M8 18H34V28C34 30.6522 32.9464 33.1957 31.0711 35.0711C29.1957 36.9464 26.6522 38 24 38H18C15.3478 38 12.8043 36.9464 10.9289 35.0711C9.05357 33.1957 8 30.6522 8 28V18Z"></path></svg></div>
+            <div class="name">Cold brew</div><div class="description">Brewed 12 hours</div>
+            <div class="price-row"><div class="price">1 900 ₸</div><button class="IconButton" type="button" aria-label="Add Cold brew to cart"><svg class="icon" viewBox="0 0 18 18"><path d="M9 3.75V14.25M3.75 9H14.25"></path></svg></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="tab-bar" aria-label="Primary navigation">
+      <a class="TabItem active" href="home.html"><svg class="icon" viewBox="0 0 24 24"><path d="M3 10.5L12 3L21 10.5V20C21 20.2652 20.8946 20.5196 20.7071 20.7071C20.5196 20.8946 20.2652 21 20 21H15V15H9V21H4C3.73478 21 3.48043 20.8946 3.29289 20.7071C3.10536 20.5196 3 20.2652 3 20V10.5Z"></path></svg><span>Home</span></a>
+      <a class="TabItem" href="home.html"><svg class="icon" viewBox="0 0 24 24"><path d="M4.5 3H8.5C9.32843 3 10 3.67157 10 4.5V8.5C10 9.32843 9.32843 10 8.5 10H4.5C3.67157 10 3 9.32843 3 8.5V4.5C3 3.67157 3.67157 3 4.5 3ZM15.5 3H19.5C20.3284 3 21 3.67157 21 4.5V8.5C21 9.32843 20.3284 10 19.5 10H15.5C14.6716 10 14 9.32843 14 8.5V4.5C14 3.67157 14.6716 3 15.5 3ZM4.5 14H8.5C9.32843 14 10 14.6716 10 15.5V19.5C10 20.3284 9.32843 21 8.5 21H4.5C3.67157 21 3 20.3284 3 19.5V15.5C3 14.6716 3.67157 14 4.5 14ZM15.5 14H19.5C20.3284 14 21 14.6716 21 15.5V19.5C21 20.3284 20.3284 21 19.5 21H15.5C14.6716 21 14 20.3284 14 19.5V15.5C14 14.6716 14.6716 14 15.5 14Z"></path></svg><span>Menu</span></a>
+      <a class="TabItem" href="cart.html"><svg class="icon" viewBox="0 0 24 24"><path d="M9 7C9 6.20435 9.31607 5.44129 9.87868 4.87868C10.4413 4.31607 11.2044 4 12 4C12.7956 4 13.5587 4.31607 14.1213 4.87868C14.6839 5.44129 15 6.20435 15 7M6 7H18L17 20H7L6 7Z"></path></svg><span>Cart</span></a>
+      <a class="TabItem" href="home.html"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21C5.5 17 8.5 15 12 15C15.5 15 18.5 17 20 21M16 8C16 10.2091 14.2091 12 12 12C9.79086 12 8 10.2091 8 8C8 5.79086 9.79086 4 12 4C14.2091 4 16 5.79086 16 8Z"></path></svg><span>Profile</span></a>
+    </nav>
+  </main>
+</body>
+</html>
