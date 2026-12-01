@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brew – Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <main class="screen">
+    <div class="content">
+      <header class="stack-xs">
+        <p class="t-body muted" id="greeting">Good morning, Aruzhan</p>
+        <h1 class="t-h1">What would you like today?</h1>
+      </header>
+
+      <label class="Input">
+        <span data-icon="search" data-icon-class="icon-18"></span>
+        <span class="visually-hidden">Search coffee</span>
+        <input id="search" type="search" placeholder="Search coffee" autocomplete="off">
+      </label>
+
+      <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+
+      <section class="stack-md" aria-labelledby="grid-title">
+        <div class="row-between">
+          <h2 class="t-h2" id="grid-title">Popular</h2>
+          <a class="t-body-medium brand" href="menu.html">See all</a>
+        </div>
+        <div class="grid" id="grid"></div>
+        <p class="t-body empty-note" id="empty" hidden>Nothing found. Try another name.</p>
+      </section>
+    </div>
+    <nav id="tabbar" data-active="home"></nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

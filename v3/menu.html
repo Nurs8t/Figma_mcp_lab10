@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brew – Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="menu">
+  <main class="screen">
+    <div class="content">
+      <header class="stack-xs">
+        <h1 class="t-h1">Menu</h1>
+        <p class="t-body muted">Freshly brewed in Almaty</p>
+      </header>
+
+      <label class="Input">
+        <span data-icon="search" data-icon-class="icon-18"></span>
+        <span class="visually-hidden">Search the menu</span>
+        <input id="search" type="search" placeholder="Search the menu" autocomplete="off">
+      </label>
+
+      <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+
+      <div class="stack-md" id="sections" style="gap: var(--spacing-xl)"></div>
+      <p class="t-body empty-note" id="empty" hidden>Nothing found. Try another name.</p>
+    </div>
+    <nav id="tabbar" data-active="menu"></nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

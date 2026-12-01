@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brew – Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cart">
+  <main class="screen">
+    <div class="content">
+      <header class="stack-xs">
+        <h1 class="t-h1">Your cart</h1>
+        <p class="t-body muted" id="count">0 items</p>
+      </header>
+
+      <div class="stack-md" id="cart-filled" style="gap: var(--spacing-xl)">
+        <div class="stack-md" id="cart-list"></div>
+
+        <section class="Card stack-sm" aria-label="Order summary">
+          <div class="row-between"><span class="t-body muted">Subtotal</span><span class="t-body-medium" id="subtotal"></span></div>
+          <div class="row-between"><span class="t-body muted">Delivery</span><span class="t-body-medium" id="delivery"></span></div>
+          <div class="divider"></div>
+          <div class="row-between"><span class="t-body-medium">Total</span><span class="t-price" id="total"></span></div>
+        </section>
+
+        <div class="stack-sm">
+          <button class="Button Button--full" id="checkout" type="button">Checkout</button>
+          <a class="Button Button--secondary Button--full" href="menu.html">Continue shopping</a>
+        </div>
+      </div>
+
+      <div class="empty-state" id="cart-empty" hidden>
+        <div class="thumb brand" data-icon="cart"></div>
+        <h2 class="t-h2">Your cart is empty</h2>
+        <p class="t-body muted">Pick something tasty from the menu.</p>
+        <a class="Button" href="menu.html">Browse the menu</a>
+      </div>
+    </div>
+    <nav id="tabbar" data-active="cart"></nav>
+  </main>
+
+  <div class="sheet-backdrop" id="sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="check" data-icon="check"></div>
+      <h2 class="t-h2" id="sheet-title">Order placed!</h2>
+      <p class="t-body muted">Order <strong id="order-no">#1001</strong> is being prepared. Delivery in about 25 minutes.</p>
+      <div class="stack-sm" style="width: 100%">
+        <a class="Button Button--full" href="profile.html">See my orders</a>
+        <button class="Button Button--secondary Button--full" id="sheet-close" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

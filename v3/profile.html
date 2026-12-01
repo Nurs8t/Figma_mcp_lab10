@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brew – Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="profile">
+  <main class="screen">
+    <div class="content">
+      <h1 class="t-h1">Profile</h1>
+
+      <section class="Card" style="display: flex; align-items: center; gap: var(--spacing-lg)">
+        <div class="Avatar t-h2" aria-hidden="true">AS</div>
+        <div class="stack-xs">
+          <p class="t-body-medium">Aruzhan Sadykova</p>
+          <p class="t-caption muted">aruzhan@example.com</p>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Statistics">
+        <div class="Stat"><p class="t-price" id="stat-orders">0</p><p class="t-caption muted">Orders</p></div>
+        <div class="Stat"><p class="t-price" id="stat-bonus">0</p><p class="t-caption muted">Bonus points</p></div>
+        <div class="Stat"><p class="t-price" id="stat-fav">0</p><p class="t-caption muted">Favorites</p></div>
+      </section>
+
+      <section class="List" aria-label="Account">
+        <button class="ListRow" type="button" aria-expanded="false" aria-controls="panel-orders">Order history</button>
+        <div class="ListPanel" id="panel-orders" hidden></div>
+        <button class="ListRow" type="button" aria-expanded="false" aria-controls="panel-fav">Favorites</button>
+        <div class="ListPanel" id="panel-fav" hidden></div>
+        <button class="ListRow" type="button">Payment methods</button>
+        <button class="ListRow" type="button">Delivery addresses</button>
+        <button class="ListRow" type="button">Help &amp; support</button>
+      </section>
+
+      <div class="stack-sm">
+        <button class="Button Button--secondary Button--full" id="logout" type="button">Log out</button>
+        <button class="t-caption muted" id="reset" type="button" style="border: 0; background: none; padding: var(--spacing-sm)">Reset demo data</button>
+      </div>
+    </div>
+    <nav id="tabbar" data-active="profile"></nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
