@@ -65,6 +65,12 @@ flowchart LR
 > [!TIP]
 > **Main lesson:** AI reads the **structure** of a design, not its picture. Clean tokens, Auto Layout, components and names become clean code — but only if the agent really has access to that structure.
 
+### 🌐 Project website
+
+The repository has its own page ([`index.html`](index.html)) that links to all three versions, the design system and the run instructions:
+
+<p align="center"><img src="screenshots/site-preview.png" alt="Project website" width="90%"></p>
+
 ---
 
 ## 🎨 1. Design and design system
@@ -126,11 +132,11 @@ All prompts are saved in **[`prompts.md`](prompts.md)**.
 
 ## 🤖 3. Version 1 — first generation
 
-Prompt 1 asked for HTML + CSS of the three frames → **[`v1/`](v1/)**. In my browser v1 looked like this:
+Prompt 1 asked for HTML + CSS of the three frames → **[`v1/`](v1/)**. This is how the v1 site looks:
 
-<p align="center">
-<img src="screenshots/v1-browser-desktop-1.png" width="45%"> &nbsp; <img src="screenshots/v1-browser-desktop-2.png" width="45%">
-</p>
+| Home | Product | Cart | Desktop 1280 px |
+|:---:|:---:|:---:|:---:|
+| <img src="screenshots/v1-home.png" width="180"> | <img src="screenshots/v1-product.png" width="180"> | <img src="screenshots/v1-cart.png" width="180"> | <img src="screenshots/v1-home-desktop-1280.png" width="300"> |
 
 <details>
 <summary><b>📋 Table of differences: Figma vs v1</b> (click to open)</summary>
@@ -283,10 +289,7 @@ Result → **[`v2/`](v2/)** (icons exported by the MCP server are in `v2/assets/
 
 ## 🚀 7. Version 3 — the working app
 
-> [!NOTE]
-> **Update after the deadline (December 2026).** v2 matched the design visually but was a static mock-up: cards were not links, the Menu and Profile tabs pointed back to Home, and no button did anything.
-
-**What I did:**
+v2 matched the design visually but was a static mock-up: cards were not links, the Menu and Profile tabs pointed back to Home, and no button did anything. To finish the app:
 
 1. **Designed the missing screens in Figma** — **Menu** and **Profile** — with the same tokens and components, plus new `MenuItem`, `ListRow` and `Icon/ChevronRight`. Now every tab has a designed screen.
 2. **Built [`v3/`](v3/)** on the v2 tokens: all 23 Figma variables, one CSS class per Figma text style (`.t-h1`, `.t-body`, `.t-caption`, `.t-price`…) instead of inline styles, one class per component.
